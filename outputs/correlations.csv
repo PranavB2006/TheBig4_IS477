@@ -1,0 +1,13 @@
+group,predictor,outcome,n,pearson_r
+All,unemployment_rate_2023,diabetes_pct_2022,3134,0.3648244643549394
+All,unemployment_rate_2023,obesity_pct_2022,3134,0.17843945377726683
+All,median_household_income_2022,diabetes_pct_2022,3143,-0.6753979951221756
+All,median_household_income_2022,obesity_pct_2022,3143,-0.590972881896114
+Metropolitan,unemployment_rate_2023,diabetes_pct_2022,1178,0.2937210433545948
+Metropolitan,unemployment_rate_2023,obesity_pct_2022,1178,0.1413083308427869
+Metropolitan,median_household_income_2022,diabetes_pct_2022,1185,-0.6243055458267961
+Metropolitan,median_household_income_2022,obesity_pct_2022,1185,-0.5982430838077284
+Nonmetropolitan,unemployment_rate_2023,diabetes_pct_2022,1956,0.3929454313474801
+Nonmetropolitan,unemployment_rate_2023,obesity_pct_2022,1956,0.186735290361896
+Nonmetropolitan,median_household_income_2022,diabetes_pct_2022,1958,-0.6974957309690999
+Nonmetropolitan,median_household_income_2022,obesity_pct_2022,1958,-0.5468614174179097

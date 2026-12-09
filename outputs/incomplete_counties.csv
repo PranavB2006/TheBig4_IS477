@@ -1,0 +1,100 @@
+FIPS,state,county,rurality,missing_fields
+09110,CT,Capitol Planning Region,Metropolitan,unemployment_rate_2023
+09120,CT,Greater Bridgeport Planning Region,Metropolitan,unemployment_rate_2023
+09130,CT,Lower Connecticut River Valley Planning Region,Metropolitan,unemployment_rate_2023
+09140,CT,Naugatuck Valley Planning Region,Metropolitan,unemployment_rate_2023
+09150,CT,Northeastern Connecticut Planning Region,Nonmetropolitan,unemployment_rate_2023
+09160,CT,Northwest Hills Planning Region,Nonmetropolitan,unemployment_rate_2023
+09170,CT,South Central Connecticut Planning Region,Metropolitan,unemployment_rate_2023
+09180,CT,Southeastern Connecticut Planning Region,Metropolitan,unemployment_rate_2023
+09190,CT,Western Connecticut Planning Region,Metropolitan,unemployment_rate_2023
+15005,HI,Kalawao County,Metropolitan,unemployment_rate_2023; median_household_income_2022
+60010,AS,Eastern District,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+60020,AS,Manu'a District,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+60050,AS,Western District,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+66010,GU,Guam,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+69085,MP,Northern Islands Municipality,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+69100,MP,Rota Municipality,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+69110,MP,Saipan Municipality,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+69120,MP,Tinian Municipality,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72001,PR,Adjuntas Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72003,PR,Aguada Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72005,PR,Aguadilla Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72007,PR,Aguas Buenas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72009,PR,Aibonito Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72011,PR,Añasco Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72013,PR,Arecibo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72015,PR,Arroyo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72017,PR,Barceloneta Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72019,PR,Barranquitas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72021,PR,Bayamón Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72023,PR,Cabo Rojo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72025,PR,Caguas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72027,PR,Camuy Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72029,PR,Canóvanas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72031,PR,Carolina Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72033,PR,Cataño Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72035,PR,Cayey Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72037,PR,Ceiba Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72039,PR,Ciales Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72041,PR,Cidra Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72043,PR,Coamo Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72045,PR,Comerío Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72047,PR,Corozal Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72049,PR,Culebra Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72051,PR,Dorado Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72053,PR,Fajardo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72054,PR,Florida Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72055,PR,Guánica Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72057,PR,Guayama Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72059,PR,Guayanilla Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72061,PR,Guaynabo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72063,PR,Gurabo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72065,PR,Hatillo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72067,PR,Hormigueros Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72069,PR,Humacao Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72071,PR,Isabela Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72073,PR,Jayuya Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72075,PR,Juana Díaz Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72077,PR,Juncos Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72079,PR,Lajas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72081,PR,Lares Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72083,PR,Las Marías Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72085,PR,Las Piedras Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72087,PR,Loíza Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72089,PR,Luquillo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72091,PR,Manatí Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72093,PR,Maricao Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72095,PR,Maunabo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72097,PR,Mayagüez Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72099,PR,Moca Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72101,PR,Morovis Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72103,PR,Naguabo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72105,PR,Naranjito Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72107,PR,Orocovis Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72109,PR,Patillas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72111,PR,Peñuelas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72113,PR,Ponce Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72115,PR,Quebradillas Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72117,PR,Rincón Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72119,PR,Río Grande Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72121,PR,Sabana Grande Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72123,PR,Salinas Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72125,PR,San Germán Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72127,PR,San Juan Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72129,PR,San Lorenzo Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72131,PR,San Sebastián Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72133,PR,Santa Isabel Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72135,PR,Toa Alta Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72137,PR,Toa Baja Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72139,PR,Trujillo Alto Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72141,PR,Utuado Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72143,PR,Vega Alta Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72145,PR,Vega Baja Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72147,PR,Vieques Municipio,Nonmetropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72149,PR,Villalba Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72151,PR,Yabucoa Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+72153,PR,Yauco Municipio,Metropolitan,median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+78010,VI,St. Croix Island,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+78020,VI,St. John Island,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022
+78030,VI,St. Thomas Island,Nonmetropolitan,unemployment_rate_2023; median_household_income_2022; diabetes_pct_2022; obesity_pct_2022

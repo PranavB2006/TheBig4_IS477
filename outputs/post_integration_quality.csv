@@ -1,0 +1,6 @@
+field,reference_year,missing,out_of_range,minimum,maximum,nonnumeric
+rucc_2023,2023,0,0,1.0,9.0,0
+unemployment_rate_2023,2023,21,0,0.3,17.3,0
+median_household_income_2022,2022,90,0,28972.0,167605.0,0
+diabetes_pct_2022,2022,89,0,5.1,26.0,0
+obesity_pct_2022,2022,89,0,17.6,52.2,0

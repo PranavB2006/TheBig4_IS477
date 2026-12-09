@@ -1,0 +1,5 @@
+,unemployment_rate_2023,unemployment_rate_2023,unemployment_rate_2023,median_household_income_2022,median_household_income_2022,median_household_income_2022,diabetes_pct_2022,diabetes_pct_2022,diabetes_pct_2022,obesity_pct_2022,obesity_pct_2022,obesity_pct_2022
+,count,mean,median,count,mean,median,count,mean,median,count,mean,median
+rurality,,,,,,,,,,,,
+Metropolitan,1244,3.6671221864951766,3.4,1185,72517.97637130802,69593.0,1186,12.524704890387858,12.3,1186,36.33212478920742,36.8
+Nonmetropolitan,1968,3.6803861788617884,3.5,1958,57703.958631256384,56882.5,1958,14.097854954034728,13.8,1958,38.40817160367722,38.8

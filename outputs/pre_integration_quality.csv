@@ -1,0 +1,6 @@
+field,source_rows,selected_rows,year,missing_values,nonnumeric,out_of_range,raw_nonfive_digit,aggregate_ids,duplicate_normalized_ids,distinct_ids
+unemployment,329726,3273,2023,0,0,0,325,53,0,3273
+income,329726,3195,2022,0,0,0,326,52,0,3195
+rucc,9703,3233,2023,0,0,0,0,0,0,3233
+diabetes,240886,3145,2022,0,0,0,1,0,0,3145
+obesity,240886,3145,2022,0,0,0,1,0,0,3145
