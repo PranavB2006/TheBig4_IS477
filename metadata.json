@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Economic conditions, rurality and health outcomes across U.S. counties",
+  "description": "County-level integration of CDC PLACES 2022 health measures, USDA 2022 income and 2023 unemployment, and 2023 RUCC.",
+  "identifier": "https://github.com/PranavB2006/TheBig4_IS477",
+  "keywords": [
+    "county FIPS",
+    "diabetes",
+    "obesity",
+    "income",
+    "unemployment",
+    "rurality"
+  ],
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Pranav Bhongir"
+    },
+    {
+      "@type": "Person",
+      "name": "Jake Adams"
+    },
+    {
+      "@type": "Person",
+      "name": "Gary Mei"
+    },
+    {
+      "@type": "Person",
+      "name": "Mukund Kasisomayajula"
+    }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "url": "https://github.com/PranavB2006/TheBig4_IS477/issues"
+  },
+  "license": "https://github.com/PranavB2006/TheBig4_IS477/blob/main/DataLicenses.md",
+  "temporalCoverage": "2022/2023",
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "text/csv",
+    "contentUrl": "https://raw.githubusercontent.com/PranavB2006/TheBig4_IS477/main/data/processed/cleaned_county_data.csv"
+  }
+}
