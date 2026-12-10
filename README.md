@@ -44,9 +44,13 @@ The [original RUCC dataset](data/raw/USDA_Rural_Urban_Continuum_Codes.csv) conta
 
 ### Organization, provenance and ethics
 
-The project uses a tabular storage model. The original files remain unchanged in data/raw, extracted files are generated in data/staging, individually cleaned tables are stored in data/cleaned, and the integrated table is stored in data/processed. Analysis and quality outputs are stored in outputs. The [checksum manifest](checksums.sha256) records the SHA-256 hashes of the supplied snapshots. The [acquisition script](acquire_data.py) verifies these snapshots and can attempt to retrieve missing files from the archived repository revision. These hashes establish whether the input bytes match the archived copies; they do not independently establish the accuracy of the original government estimates. Exact original download dates were not recorded in the supplied files. The [metadata](metadata.json) and [data dictionary](DataDictionary.md) document the project and its variables.
+Our project uses a tabular storage model where each dataset is stored as a CSV file. The original datasets are stored in [data/raw](data/raw/), the individually cleaned datasets are stored in [data/cleaned](data/cleaned/), and the final integrated dataset is stored in [data/processed](data/processed/). The results of our analysis and quality assessments are stored in [outputs](outputs/).
 
-All sources are government data. We attribute the sources and discuss their rights in [DataLicenses.md](DataLicenses.md). The exact source-specific terms should be confirmed before release. The data is aggregated by county, and no individual medical records are used. We avoid interpreting county-level associations as individual-level outcomes or as evidence of causation. We also avoid describing a county as unhealthy solely based on the two measures used in this project.
+Our [data acquisition script](acquire_data.py) retrieves any missing original datasets from an archived version of our GitHub repository. The script uses SHA-256 checksums stored in [checksums.sha256](checksums.sha256) to verify that the datasets have not changed. It also automatically extracts the CDC dataset from its ZIP file into the staging folder. This allows users to reproduce our analysis using the same versions of the datasets that we used throughout the project. The original sources are documented in our references section, although the exact original download dates were not recorded.
+
+Our [metadata file](metadata.json) and [data dictionary](DataDictionary.md) provide additional information about the structure, sources, and variables used in our project.
+
+All three datasets were obtained from government sources and are properly attributed in our [DataLicenses.md](DataLicenses.md) file. Federal government-created data are generally not subject to copyright in the United States, although third-party content may have additional restrictions. The software created by our team is licensed under the [MIT License](LICENSE). The data is aggregated by county and does not contain individual medical records or personally identifiable information. We also recognize that relationships found at the county level do not necessarily apply to individuals and do not establish causation.
 
 ## Data quality
 
@@ -163,4 +167,4 @@ All four team members contributed to the final project and individually committe
 - NumPy developers. NumPy 2.3.5. [Documentation](https://numpy.org/doc/).
 - Matplotlib development team. Matplotlib 3.10.8. [Documentation](https://matplotlib.org/stable/).
 - Schema.org. Dataset metadata vocabulary. [Specification](https://schema.org/Dataset).
-- Software license: [MIT license (proposed, pending team approval)](LICENSE). Data rights: [DataLicenses.md](DataLicenses.md).
+- Software license: [MIT License](LICENSE). Data rights and attribution: [DataLicenses.md](DataLicenses.md).
