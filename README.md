@@ -145,6 +145,8 @@ python run_all.py
 
 On Windows PowerShell, activate using `.venv\Scripts\Activate.ps1` instead. The workflow uses the committed raw snapshots by default, so no network connection is needed once dependencies are installed. If a raw snapshot is missing, acquisition attempts to download it from the original repository revision and verifies its checksum. We tested the data acquisition script using a fresh clone of our GitHub repository without the original datasets present. All three datasets were successfully retrieved and verified using their SHA-256 checksums. This confirms that users can recover the original datasets if they are missing. The stages are [acquisition](acquire_data.py), [initial quality assessment](assess_quality_pre.py), [cleaning](clean_data.py), [integration](integrate_data.py), [final quality assessment](assess_quality_post.py), and [analysis](analyze.py). The generated staging folder is excluded from Git. The original [project plan](ProjectPlan.md) and [status report](StatusReport.md) provide earlier project history.
 
+We also tested the entire automated workflow using a fresh clone of our GitHub repository and a newly created Python virtual environment. All required packages were successfully installed and the workflow ran without errors. The integrated dataset contained 3,233 records, of which 3,134 were complete, resulting in a completeness rate of 96.94%. These results matched our original analysis and demonstrate that our project is reproducible.
+
 ## Individual contributions
 
 Pranav Bhongir: Worked on the final project documentation, interpretation of the analysis results, and discussion of the findings. Updated the README to address the project requirements and incorporate feedback from previous milestones.
