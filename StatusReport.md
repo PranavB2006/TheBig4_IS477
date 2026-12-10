@@ -21,9 +21,15 @@ Our project plan can be found in [ProjectPlan.md](ProjectPlan.md).
 ### 2. Data Acquisition
 **Status: Completed**
 
-We collected the three government datasets we need for our project. The CDC PLACES dataset gives us diabetes and obesity rates for each county. The USDA economic dataset gives us unemployment rates and median household income. The USDA Rural-Urban Continuum Codes help us separate counties into metropolitan and nonmetropolitan groups.
+We collected the three government datasets we need for our project:
+
+- [CDC PLACES Dataset](data/raw/CDC_County_Diabetes_and_Obesity_Levels.csv.zip): Provides diabetes and obesity rates for each county.
+- [USDA Economic Dataset](data/raw/USDA_Unemployment_and_Median_Household_Income.csv): Provides unemployment rates and median household income for each county.
+- [USDA Rural-Urban Continuum Codes](data/raw/USDA_Rural_Urban_Continuum_Codes.csv): Helps us separate counties into metropolitan and nonmetropolitan groups.
 
 We also looked at the sources and years for each dataset to see if there were any differences. We uploaded all three original datasets to our [data/raw/](data/raw/) folder on GitHub. This allows all team members to access the same files and use them for the remaining parts of the project.
+
+Following the Milestone 3 feedback, we also added links to our [data acquisition script](acquire_data.py) and [SHA-256 checksums](checksums.sha256), which are used to verify the integrity of our datasets.
 
 ### 3. Initial Quality Assessment
 
@@ -33,7 +39,7 @@ We checked the datasets for missing values, duplicate records, different data ty
 
 Since the datasets came from different sources, we also looked at differences in the years they covered. This helped us figure out what needed to be fixed before combining the data.
 
-We also created a data quality summary to help us check the completeness of our combined dataset.
+We also created a data quality summary to help us check the completeness of our combined dataset. The data quality assessment can be found in our quality assessment script and data quality summary.
 
 ### 4. Cleaning and Integration
  
@@ -45,7 +51,7 @@ We also organized the CDC PLACES dataset so each county had one row with its hea
 
 We checked for counties that did not match between the datasets. We also made sure not to replace missing values with zero since that could affect our results. We will use the cleaned dataset for the next part of our project.
 
-We uploaded our cleaning script and integration script to GitHub. We also uploaded our cleaned dataset to the data/processed/ folder so everyone can access it.
+We uploaded our cleaning script and integration script to GitHub. We also uploaded our cleaned dataset to the data/processed/ folder so everyone can access it. We uploaded our cleaning script and integration script to GitHub. We also uploaded our cleaned and integrated dataset so everyone can access it.
 
 ### 5. Data Analysis
  
